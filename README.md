@@ -12,6 +12,10 @@
 ![Alura](https://img.shields.io/badge/Alura-Imersão%20Front--End-0A3871)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
+## English overview
+
+Mestre das Peças is a front-end e-commerce simulation for gaming hardware. Built with HTML, CSS, and JavaScript, it demonstrates a storefront and a shopping cart persisted in browser storage.
+
 ---
 
 ## 📌 Sobre o Projeto
