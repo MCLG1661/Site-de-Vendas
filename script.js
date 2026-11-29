@@ -10,13 +10,29 @@ class CarrinhoGamer {
 
     // Salvar no localStorage
     salvarNoStorage() {
-        localStorage.setItem('carrinhoMestre', JSON.stringify(this.itens));
+        try {
+            localStorage.setItem('carrinhoMestre', JSON.stringify(this.itens));
+        } catch {
+            // O carrinho continua disponível em memória nesta sessão.
+        }
     }
 
     // Carregar do localStorage
     carregarDoStorage() {
-        const dados = localStorage.getItem('carrinhoMestre');
-        return dados ? JSON.parse(dados) : [];
+        try {
+            const itens = JSON.parse(localStorage.getItem('carrinhoMestre'));
+            return Array.isArray(itens) ? itens.filter(item =>
+                item &&
+                typeof item.id === 'string' &&
+                typeof item.nome === 'string' &&
+                Number.isFinite(item.preco) &&
+                item.preco >= 0 &&
+                (item.quantidade == null ||
+                    (Number.isInteger(item.quantidade) && item.quantidade > 0))
+            ) : [];
+        } catch {
+            return [];
+        }
     }
 
     // Adicionar item
@@ -187,6 +203,13 @@ class CarrinhoGamer {
  * Este código será executado quando o DOM estiver totalmente carregado.
  */
 document.addEventListener('DOMContentLoaded', () => {
+    const newsletter = document.getElementById('newsletter-demo');
+    newsletter.addEventListener('submit', event => {
+        event.preventDefault();
+        document.getElementById('newsletter-status').textContent =
+            'Simulação concluída. Nenhum cadastro foi realizado.';
+    });
+
     const carrinho = new CarrinhoGamer();
 
     document.querySelectorAll('article button').forEach(botao => {
