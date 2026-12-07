@@ -9,8 +9,8 @@
 ![Responsive](https://img.shields.io/badge/Design-Responsive-7952B3)
 ![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?logo=github)
 ![AI Assisted](https://img.shields.io/badge/Development-AI%20Assisted-8A2BE2)
-![Alura](https://img.shields.io/badge/Alura-Imersão%20Front--End-0A3871)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Alura](https://img.shields.io/badge/Alura-Imers%C3%A3o%20Front--End-0A3871)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
