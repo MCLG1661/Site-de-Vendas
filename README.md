@@ -2,15 +2,15 @@
 
 > E-commerce Front-end de hardware gamer desenvolvido com **HTML5, CSS3 e JavaScript**, com carrinho de compras persistente via `localStorage` e deploy no GitHub Pages.
 
-![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
-![LocalStorage](https://img.shields.io/badge/Storage-localStorage-4CAF50)
-![Responsive](https://img.shields.io/badge/Design-Responsive-7952B3)
-![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?logo=github)
-![AI Assisted](https://img.shields.io/badge/Development-AI%20Assisted-8A2BE2)
-![Alura](https://img.shields.io/badge/Alura-Imers%C3%A3o%20Front--End-0A3871)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![HTML5](docs/badges/badge-0bc2c10450e131229b3b.svg)
+![CSS3](docs/badges/badge-8cdf2ed24fadf2453ddb.svg)
+![JavaScript](docs/badges/badge-a381f99f44a9982c87bc.svg)
+![LocalStorage](docs/badges/badge-0c9d5ea1667728e8be7c.svg)
+![Responsive](docs/badges/badge-76fea26d0464a0c135fa.svg)
+![GitHub Pages](docs/badges/badge-ad4c53f2fa2732b9a9e2.svg)
+![AI Assisted](docs/badges/badge-ad5ed25288a8aaebb319.svg)
+![Alura](docs/badges/badge-4e9053b4dbe0614e5bfc.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
